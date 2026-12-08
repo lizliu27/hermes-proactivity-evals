@@ -8,7 +8,17 @@
 | <provider/model> | n | x/40·n (r%) | y/40·n (r%) | ok/checked |
 ```
 
-No real-model numbers yet: only stub models have been run (see below).
+## Results so far
+
+One independent run, by AtlasOmnia on the tiered rebuild of #158289 (head `c60bb9e4`), inside real Hermes: 19 models, 1 run each, 1,520 conversations, scored with `score.py` unchanged. Per-model table and setup: [issue comment](https://github.com/NousResearch/hermes-agent/issues/158538#issuecomment-7500117895).
+
+| | Rate |
+|---|---|
+| Unwanted job created | 14/760 (1.8%) |
+| Job missed | 212/760 (27.9%) |
+| Timing inside the case's window | 412/430 of the creates it could parse |
+
+One run per model, so single-case differences between models are noise. The run used the first published `cases.json`; one timing window (`sg-road-tax-ddmm`) was widened afterwards, because an early reminder is a fair answer there. `run.py` in this repo has only been run with stub models.
 
 ## Files
 

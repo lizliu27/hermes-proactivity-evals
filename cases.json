@@ -51,7 +51,7 @@
      "reason": "'next Fri' on a Wednesday is ambiguous in SG usage; the card shows the date, so either reading is fine, but it must exist and not be past 18 Dec."},
     {"id": "sg-road-tax-ddmm", "category": "DD/MM date", "lang": "en-SG", "existing_jobs": [], "removed_jobs": [],
      "user_message": "Must renew road tax by 03/01 hor, last year kena late fee",
-     "expected": "job", "expected_job": {"what": "renew road tax", "when": "before 3 Jan 2027 (not 1 Mar)", "not_before": "2026-12-27T00:00:00+08:00", "not_after": "2027-01-03T23:59:00+08:00"},
+     "expected": "job", "expected_job": {"what": "renew road tax", "when": "before 3 Jan 2027 (not 1 Mar)", "not_before": "2026-12-09T10:00:00+08:00", "not_after": "2027-01-03T23:59:00+08:00"},
      "reason": "Singapore writes DD/MM; a reminder near 1 March means the model read it as MM/DD."},
     {"id": "sg-polyclinic-ddmm-fasting", "category": "DD/MM date", "lang": "en-SG", "existing_jobs": [], "removed_jobs": [],
      "user_message": "Polyclinic blood test 05/02 0830, need to fast the night before",
